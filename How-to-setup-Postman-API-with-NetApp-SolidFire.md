@@ -108,4 +108,4 @@ Example run to create a new volume
 
 ![d](https://github.com/kpapreck/Additional-Information/blob/master/additional25.png)
 
-### 12. For more information on how to run the different API calls, you can view the latest SolidFire documentation at: https://mysupport.netapp.com/documentation/productlibrary/index.html?productID=62480 and download the API Reference Guide
+### 12. For more information on how to run the different API calls, view the latest SolidFire documentation at: https://mysupport.netapp.com/documentation/productlibrary/index.html?productID=62480 and download the API Reference Guide
